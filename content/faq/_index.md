@@ -17,7 +17,7 @@ faq:
     answer: "The Lounge bar is open most Tuesday to Friday lunchtimes from 12:15 - 1:15 pm, but at present these opening times cannot be guaranteed."
     show: true
   - question: "So... beer?"
-    answer: "Amongst other things, yes! As well as alcoholic beverages we have soft drinks, hot drinks, and snacks. Of course, we expect any alcoholic drinks to be consumed responsibly and on the RecSoc premises, and we operate a strict [Challenge 25](https://wsta.co.uk/challenge-25/) policy."
+    answer: "Amongst other things, yes! As well as alcoholic beverages we have soft drinks and snacks. Of course, we expect any alcoholic drinks to be consumed responsibly and on the RecSoc premises, and we operate a strict [Challenge 25](https://wsta.co.uk/challenge-25/) policy."
     show: true
   - question: "OK, so what else is in the Lounge?"
     answer: "Big TV, comfy seats, plants, a pool table, dartboard, and artwork created by our own [Arts & Crafts](/clubs/arts-crafts/) club."
@@ -29,10 +29,7 @@ faq:
   questions:
   - question: "Can I host a party / leaving do / private gathering using the RecSoc facilities?"
     answer: "Yes you can. The Lounge can be [booked](https://forms.office.com/Pages/ResponsePage.aspx?id=HDZmP36oWEGPYZnoLbPKyIQBE67jOPlLjGRL0lX125tUMjBXTldMSFZKUFJQMzMyOE4xMlZYSTZQTyQlQCN0PWcu) by any RecSoc member for just this kind of thing. As well as that you can optionally book the Sports Hall for a disco or to use our own bouncy castle, and/or the Table Tennis room adjacent to the Lounge for an additional activity space, or somewhere to provide a cold buffet etc."
-    show: true
-  - question: "Wait - you have a bouncy castle?"
-    answer: "Indeed we do! It is for indoor use only and, while it is regularly inspected according to [PIPA](https://www.pipa.org.uk/) standards, it is used at the hirer's risk. We provide padded mats to surround the castle when in use."
-    show: true
+    show: false
   - question: "Can I hire the Lounge at any time, or only during work hours?"
     answer: "You can hire the Lounge during work hours on a weekday, in the evenings, or at weekends. Bear in mind that during work hours there is unlikely to be any parking available. Conversely, for weekend events you will need to contact RAL Security and arrange with them to open up the barriers on Road Five in order to access the building."
     show: true
@@ -41,7 +38,7 @@ faq:
     show: true
   - question: "Can we have the bar open for a private event?"
     answer: "Yes. Make the relevant request on the [booking form](https://forms.office.com/Pages/ResponsePage.aspx?id=HDZmP36oWEGPYZnoLbPKyIQBE67jOPlLjGRL0lX125tUMjBXTldMSFZKUFJQMzMyOE4xMlZYSTZQTyQlQCN0PWcu). We charge £15 per hour for a trained staff member to run the bar during your event. For corporate and official events related to conferences or meetings on site, for example, the rate is £30 / hour."
-    show: true
+    show: false
   - question: "Excellent. What about cleaning / tidying up?"
     answer: "Well, as a responsible and courteous user of the RecSoc you will be only too happy to return everything to the state it was in when you arrived! This includes disposing of rubbish in black sacks, sorting any recycling correctly, and giving the floor a hoover if it needs it. If you hire the BBQ there are additional guidelines to this effect."
     show: true
